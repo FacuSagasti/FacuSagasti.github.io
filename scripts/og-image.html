@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- Plantilla para public/og-image.png (1200×630). Regenerar con scripts/generate-images.sh -->
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=block"
+      rel="stylesheet"
+    />
+    <style>
+      * { margin: 0; box-sizing: border-box; }
+      html, body { width: 1200px; height: 630px; overflow: hidden; background: #0a0a0f; }
+      body {
+        position: relative;
+        font-family: 'Space Grotesk', sans-serif;
+        color: #e5e7eb;
+        padding: 72px 84px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .grid {
+        position: absolute; inset: 0;
+        background-image:
+          linear-gradient(rgba(34, 211, 238, 0.09) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(34, 211, 238, 0.09) 1px, transparent 1px);
+        background-size: 48px 48px;
+        mask-image: radial-gradient(ellipse 85% 75% at 70% 40%, #000 25%, transparent 100%);
+      }
+      .glow1 { position: absolute; width: 640px; height: 640px; right: -160px; top: -220px; border-radius: 50%; background: rgba(34, 211, 238, 0.18); filter: blur(120px); }
+      .glow2 { position: absolute; width: 520px; height: 520px; right: 120px; bottom: -300px; border-radius: 50%; background: rgba(168, 85, 247, 0.22); filter: blur(120px); }
+      .orb { position: absolute; right: 90px; top: 50%; transform: translateY(-50%); opacity: 0.8; }
+      .frame { position: absolute; inset: 28px; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 22px; }
+      .corner { position: absolute; width: 34px; height: 34px; }
+      .tl { top: 28px; left: 28px; border-top: 2px solid #22d3ee; border-left: 2px solid #22d3ee; border-top-left-radius: 22px; }
+      .br { bottom: 28px; right: 28px; border-bottom: 2px solid #a855f7; border-right: 2px solid #a855f7; border-bottom-right-radius: 22px; }
+      .content { position: relative; }
+      .kicker { font-family: 'JetBrains Mono', monospace; font-size: 24px; color: #22d3ee; letter-spacing: 0.08em; }
+      h1 { margin-top: 18px; font-size: 112px; line-height: 0.95; font-weight: 700; color: #fff; letter-spacing: -0.02em; }
+      h1 span { background: linear-gradient(90deg, #22d3ee, #c084fc); -webkit-background-clip: text; background-clip: text; color: transparent; }
+      .role { margin-top: 30px; font-size: 36px; font-weight: 500; }
+      .term { margin-top: 22px; font-family: 'JetBrains Mono', monospace; font-size: 24px; color: #9ca3af; }
+      .term b { color: #c084fc; font-weight: 400; }
+      .term i { font-style: normal; color: #22d3ee; }
+      .loc { margin-top: 10px; font-size: 22px; }
+    </style>
+  </head>
+  <body>
+    <div class="grid"></div>
+    <div class="glow1"></div>
+    <div class="glow2"></div>
+    <svg class="orb" width="380" height="380" viewBox="-1.1 -1.1 2.2 2.2" fill="none" stroke-width="0.006">
+      <g stroke="#a855f7" opacity="0.7">
+        <circle r="1" />
+        <ellipse rx="1" ry="0.35" />
+        <ellipse rx="1" ry="0.7" />
+        <ellipse rx="0.35" ry="1" />
+        <ellipse rx="0.7" ry="1" />
+      </g>
+      <g stroke="#22d3ee" opacity="0.5">
+        <ellipse rx="1" ry="0.35" transform="rotate(45)" />
+        <ellipse rx="1" ry="0.35" transform="rotate(-45)" />
+      </g>
+    </svg>
+    <div class="frame"></div>
+    <div class="corner tl"></div>
+    <div class="corner br"></div>
+    <div class="content">
+      <p class="kicker">// facusagasti.github.io</p>
+      <h1>Facundo<br /><span>Sagasti</span></h1>
+      <p class="role">Desarrollador de Software Jr. | QA / Tester TI</p>
+      <p class="term"><b>~/facundo $</b> <i>Java · Spring Boot · .NET · React</i></p>
+      <p class="term loc">Montevideo, Uruguay</p>
+    </div>
+  </body>
+</html>
