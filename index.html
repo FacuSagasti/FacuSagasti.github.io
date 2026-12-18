@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facundo Sagasti — Portfolio</title>
+<meta name="claude:search" content="Sitio web personal de un desarrollador de software y tester QA, con perfil, proyecto destacado, experiencia, habilidades, educación y contacto. Diseño en blanco y negro con un campo verde menta y una ventana de terminal ilustrada en la portada. Es un portfolio o página de presentación profesional para GitHub Pages.">
+<meta name="description" content="Facundo Sagasti — Desarrollador de Software Jr. y Tester TI en Montevideo, Uruguay. Java, Spring Boot, .NET, React, SQL, Cypress y Playwright.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0b0b);--ink:light-dark(#0b0b0b,#f2f2f2);--soft:light-dark(#5a5a5a,#a8a8a8);--line:light-dark(#e4e4e4,#262626);--mint:#b8f5d0;--mintInk:#0b0b0b;--card:light-dark(#f5f5f5,#151515)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:28px}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,a:focus-visible{outline:3px solid #2bbf72;outline-offset:3px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.tags li{padding:5px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+nav b{font-family:"Space Grotesk";font-size:19px}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;overflow-x:auto}
+nav ul a{display:block;padding:10px 12px;text-decoration:none;font-size:15px;color:var(--soft);white-space:nowrap}
+nav ul a:hover{color:var(--ink)}
+@media(max-width:760px){nav ul{display:none}}
+</style>
+<nav><div class="wrap"><b>Facundo Sagasti</b>
+<ul><li><a href="#sobre-mi">Sobre mí</a></li><li><a href="#proyecto">Proyecto</a></li><li><a href="#experiencia">Experiencia</a></li><li><a href="#habilidades">Habilidades</a></li><li><a href="#contacto">Contacto</a></li></ul>
+</div></nav>
+
+<style>
+#hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(88vh,760px)}
+#hero .txt{display:flex;flex-direction:column;justify-content:center;gap:22px;padding:clamp(40px,6vw,88px) max(5vw,16px)}
+#hero h1{font-size:clamp(44px,6.2vw,80px);letter-spacing:-.02em}
+#hero .role{font-size:clamp(19px,2vw,24px);font-weight:500}
+#hero p{margin:0;max-width:52ch;color:var(--soft);font-size:17px}
+#hero .cta{display:flex;flex-wrap:wrap;gap:10px}
+#hero .loc{font-size:14px;color:var(--soft)}
+.field{background:var(--mint);color:var(--mintInk);display:grid;place-items:center;padding:clamp(28px,5vw,64px) max(4vw,16px);position:relative;overflow:hidden}
+.field::before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:#9ee9bd;right:-18%;top:-22%}
+.term{position:relative;width:100%;max-width:540px;background:#0d0f0e;color:#d9e6de;border-radius:14px;box-shadow:0 28px 0 -10px #7fd8a5,0 30px 60px -20px rgba(0,0,0,.45);font:14px/1.75 "JetBrains Mono",ui-monospace,monospace;overflow:hidden}
+.term .bar{display:flex;gap:7px;align-items:center;padding:12px 14px;background:#1b1f1d}
+.term .bar i{width:11px;height:11px;border-radius:50%;background:#3b423e}
+.term .bar i:first-child{background:#ff5f57}.term .bar i:nth-child(2){background:#febc2e}.term .bar i:nth-child(3){background:#28c840}
+.term .bar span{margin-left:10px;color:#8a978f;font-size:13px}
+.term pre{margin:0;padding:18px 20px 22px;white-space:pre-wrap;overflow-wrap:anywhere}
+.ok{color:#7ef0a8}.dim{color:#7d8a83}.k{color:#ffd479}.s{color:#9ecbff}
+.term .cur{display:inline-block;width:9px;height:17px;background:#7ef0a8;vertical-align:-3px;animation:b 1.1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+.field small{position:absolute;bottom:12px;right:16px;font-size:13px;opacity:.7}
+@media(max-width:860px){#hero{grid-template-columns:1fr;min-height:0}.field{padding-block:40px 56px}}
+</style>
+<header id="hero">
+<div class="txt">
+<h1>Facundo Sagasti</h1>
+<div class="role">Desarrollador de Software Jr. · QA / Tester TI</div>
+<p>Construyo y pruebo software con Java, Spring Boot, .NET, React y SQL. Vengo del mundo de la calidad, así que escribo código pensando en cómo se va a romper antes de que llegue a producción.</p>
+<div class="cta">
+<a class="btn fill" href="https://github.com/FacuSagasti" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/facundosagasti/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="#contacto">Contacto</a>
+</div>
+<div class="loc">Montevideo, Uruguay · Creciendo en el mundo del desarrollo de software</div>
+</div>
+<div class="field" aria-hidden="true">
+<div class="term">
+<div class="bar"><i></i><i></i><i></i><span>kartera — npx cypress run</span></div>
+<pre><span class="dim">$</span> npx cypress run <span class="s">--spec</span> cobranzas.cy.js
+
+<span class="k">  Cobranzas</span>
+    <span class="ok">✓</span> genera vencimientos recurrentes <span class="dim">(412ms)</span>
+    <span class="ok">✓</span> registra y concilia un pago <span class="dim">(538ms)</span>
+    <span class="ok">✓</span> envía aviso de cobro por email <span class="dim">(297ms)</span>
+    <span class="ok">✓</span> aísla datos por empresa <span class="dim">(361ms)</span>
+
+<span class="k">  API</span> <span class="dim">GET /api/clientes</span>
+    <span class="ok">✓</span> responde 401 sin JWT
+    <span class="ok">✓</span> responde 200 con token válido
+
+  <span class="ok">6 passing</span> <span class="dim">(2s)</span>
+<span class="dim">$</span> <span class="cur"></span></pre>
+</div>
+<small>Ilustración</small>
+</div>
+</header>
+
+<style>
+#sobre-mi .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+#sobre-mi p{font-size:17px;max-width:65ch;margin:0 0 16px}
+.facts{display:grid;gap:0;border-top:2px solid var(--ink)}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts span{color:var(--soft)}
+.facts b{text-align:right;font-weight:600}
+@media(max-width:860px){#sobre-mi .grid{grid-template-columns:1fr}}
+</style>
+<section id="sobre-mi" class="band"><div class="wrap">
+<h2>Sobre mí</h2>
+<div class="grid">
+<div>
+<p>Soy estudiante avanzado de Analista en Tecnologías de la Información en la Universidad ORT Uruguay (Plan 2019) y estoy desarrollando mi proyecto final de carrera. Trabajo como Tester TI en el área de desarrollo de ACCESA, donde participo en todo el ciclo de calidad del software: pruebas funcionales y de APIs, automatización, revisión de código y validación de datos con SQL. Además, potencio el desarrollo con IA, con buen manejo de hooks, MCPs, skills, subagentes, agent teams, worktrees y plugins.</p>
+<p>Tengo formación en desarrollo backend con Java (Spring Boot) y C# (ASP.NET MVC, Web API REST, Entity Framework), y en frontend con JavaScript, React, HTML, CSS y Bootstrap. Quiero seguir creciendo en el mundo del desarrollo de software, aportando una mirada orientada a la calidad, el detalle y el trabajo en equipo.</p>
+</div>
+<div class="facts">
+<div><span>Rol actual</span><b>Tester TI · ACCESA</b></div>
+<div><span>Formación</span><b>Analista en TI · ORT</b></div>
+<div><span>Proyecto final</span><b>Kartera (en curso)</b></div>
+<div><span>Idiomas</span><b>Español nativo · Inglés avanzado</b></div>
+<div><span>Ubicación</span><b>Montevideo, Uruguay</b></div>
+</div>
+</div>
+</div></section>
+
+<style>
+#proyecto{background:var(--ink);color:var(--bg)}
+#proyecto .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
+#proyecto h2{margin:0}
+#proyecto .meta{color:var(--mint);font-weight:500}
+#proyecto .lead{font-size:clamp(18px,1.8vw,21px);max-width:68ch;margin:0 0 36px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1px;background:color-mix(in srgb,var(--bg) 22%,transparent);border:1px solid color-mix(in srgb,var(--bg) 22%,transparent);margin-bottom:36px}
+.feat div{background:var(--ink);padding:22px}
+.feat h3{font-size:19px;margin-bottom:8px;color:var(--mint)}
+.feat p{margin:0;font-size:15px;opacity:.85}
+#proyecto .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+#proyecto h4{font-family:"Space Grotesk";font-size:17px;margin:0 0 12px}
+#proyecto .tags li{border-color:color-mix(in srgb,var(--bg) 30%,transparent)}
+#proyecto .tags li.on{background:var(--mint);color:var(--mintInk);border-color:var(--mint);font-weight:600}
+#proyecto .cols p{margin:0;opacity:.85}
+@media(max-width:760px){#proyecto .cols{grid-template-columns:1fr}}
+</style>
+<section id="proyecto" class="band"><div class="wrap">
+<div class="head"><h2>Kartera</h2><div class="meta">Proyecto final · Universidad ORT Uruguay · Oct. 2026 – Feb. 2027 (en curso)</div></div>
+<p class="lead">Plataforma web SaaS multi-tenant que automatiza la gestión de cobranzas y la proyección del flujo de caja en empresas de servicios. La desarrollo en equipo con Santiago Verdias y Lorenzo Schinca, junto a una empresa uruguaya de seguridad privada como cliente real, que gestionaba sus cuentas por cobrar con planillas y avisos manuales.</p>
+<div class="feat" id="feat"></div>
+<div class="cols">
+<div><h4>Tecnologías</h4><ul class="tags"><li class="on">.NET (API REST)</li><li class="on">React</li><li class="on">MySQL</li><li class="on">Microsoft Azure</li><li>Git / GitHub (GitFlow)</li><li>Jira</li><li>JWT</li></ul></div>
+<div><h4>Metodología</h4><p>Scrum con sprints de dos semanas, priorización MoSCoW, plan de calidad (SQA), gestión de riesgos y pruebas de aceptación (UAT) con el cliente en cada iteración.</p></div>
+</div>
+</div></section>
+
+<style>
+.tl{display:grid;gap:0;border-left:2px solid var(--ink);margin-left:6px}
+.job{position:relative;padding:0 0 40px 32px}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:-9px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--ink)}
+.job.now::before{background:var(--mint)}
+.job h3{font-size:clamp(21px,2.2vw,26px)}
+.job .when{color:var(--soft);font-size:15px;margin:6px 0 12px}
+.job ul{margin:0;padding-left:20px;max-width:75ch}
+.job li{margin-bottom:6px}
+</style>
+<section id="experiencia" class="band"><div class="wrap">
+<h2>Experiencia</h2>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<style>
+#habilidades{background:var(--card)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.sk div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}
+.sk h3{font-size:20px;margin-bottom:14px}
+.soft{margin-top:28px;color:var(--soft)}
+</style>
+<section id="habilidades" class="band"><div class="wrap">
+<h2>Habilidades</h2>
+<div class="sk" id="sk"></div>
+<p class="soft">Comunicación clara y asertiva · Resolución de problemas · Atención al detalle · Aprendizaje rápido · Trabajo en equipo</p>
+</div></section>
+
+<style>
+#formacion .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+#formacion .c{border-top:2px solid var(--ink);padding-top:16px}
+#formacion h3{font-size:20px;margin-bottom:6px}
+#formacion p{margin:0;color:var(--soft)}
+#formacion .c p+p{margin-top:4px}
+</style>
+<section id="formacion" class="band"><div class="wrap">
+<h2>Formación e idiomas</h2>
+<div class="g">
+<div class="c"><h3>Analista en Tecnologías de la Información</h3><p>Universidad ORT Uruguay · Plan 2019</p><p>En curso, proyecto final de carrera</p></div>
+<div class="c"><h3>Bachillerato Físico-Matemático</h3><p>Colegio Nacional José Pedro Varela</p><p>Completo</p></div>
+<div class="c"><h3>Idiomas</h3><p>Español: nativo</p><p>Inglés: First Certificate in English (B2), Cambridge · Certificate of Proficiency in English (C2), en curso</p></div>
+</div>
+</div></section>
+
+<style>
+#contacto{background:var(--mint);color:var(--mintInk)}
+#contacto .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end}
+#contacto h2{font-size:clamp(36px,5vw,60px);margin-bottom:16px}
+#contacto p{margin:0;max-width:48ch;font-size:17px}
+.links{display:grid;border-top:2px solid var(--mintInk)}
+.links a,.links div{display:flex;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:1px solid rgba(0,0,0,.25);text-decoration:none;font-weight:500;flex-wrap:wrap}
+.links span{opacity:.7}
+.links a:hover b{text-decoration:underline}
+.copy{font:inherit;font-weight:600;background:var(--mintInk);color:var(--mint);border:0;border-radius:999px;padding:0 16px;min-height:44px;cursor:pointer}
+@media(max-width:760px){#contacto .g{grid-template-columns:1fr}}
+footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}
+</style>
+<section id="contacto" class="band"><div class="wrap g">
+<div><h2>Hablemos</h2><p>Quiero seguir creciendo en el mundo del desarrollo de software. Si tenés una oportunidad o querés conocer más sobre mi trabajo, escribime.</p></div>
+<div class="links">
+<div><span>Email</span><b>facusagasti28@gmail.com</b><button class="copy" id="cp" type="button">Copiar email</button></div>
+<a href="https://www.linkedin.com/in/facundosagasti/" target="_blank" rel="noopener"><span>LinkedIn</span><b>linkedin.com/in/facundosagasti</b></a>
+<a href="https://github.com/FacuSagasti" target="_blank" rel="noopener"><span>GitHub</span><b>github.com/FacuSagasti</b></a>
+</div>
+</div></section>
+<footer>© 2026 Facundo Sagasti · Montevideo, Uruguay</footer>
+
+<script>
+{
+const feats=[
+["Clientes y contratos","Gestión centralizada con generación automática de vencimientos recurrentes."],
+["Pagos y conciliación","Registro de pagos con comprobantes adjuntos y trazabilidad completa."],
+["Avisos automáticos","Notificaciones de cobro por WhatsApp Business API y correo electrónico."],
+["Flujo de caja","Calendario de obligaciones y proyección, con exportación a PDF y Excel."],
+["Costo hora-hombre","Cálculo con aportes, aguinaldo, licencia y salario vacacional, y simulador de cotizaciones."],
+["Multi-tenant y seguridad","Aislamiento de datos por empresa y control de acceso con JWT."]];
+document.getElementById('feat').innerHTML=feats.map(([t,d])=>`<div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const jobs=[
+{t:"Tester TI",c:"ACCESA S.A.",w:"Mayo 2026 – Actualidad · Montevideo",now:1,p:[
+"Diseño y ejecución de casos de prueba funcionales, de integración, de regresión y de aceptación de usuario (UAT).",
+"Pruebas de APIs REST con Postman: validación de endpoints, códigos de respuesta, contratos y datos.",
+"Automatización de pruebas end-to-end con Cypress y Playwright para reducir el trabajo manual en regresiones.",
+"Revisión de código mediante el desarrollo de auditores de backend y frontend, para detectar errores tempranamente y mejorar la mantenibilidad.",
+"Consultas SQL para validar la integridad y consistencia de los datos.",
+"Registro, priorización y seguimiento de defectos en Jira."]},
+{t:"Agente de Contact Center · Área Móvil",c:"ACCESA S.A.",w:"Marzo 2024 – Mayo 2026 · Montevideo",p:[
+"Atención y resolución de consultas e incidencias técnicas de clientes de telefonía móvil.",
+"Análisis de cada caso para identificar la causa del problema y ofrecer la solución más eficiente.",
+"Desarrollo de habilidades de comunicación, empatía y trabajo bajo presión, hoy aplicadas al reporte claro de defectos y a la colaboración con equipos técnicos."]},
+{t:"Vendedor (suplencia)",c:"Licorería Defensa",w:"Julio 2023 – Diciembre 2023",p:[
+"Ventas presenciales, telefónicas y web; gestión de stock en Excel y trato con proveedores."]}];
+document.getElementById('tl').innerHTML=jobs.map(j=>`<div class="job${j.now?' now':''}"><h3>${j.t}</h3><div class="when">${j.c} · ${j.w}</div><ul>${j.p.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const skills=[
+["Backend",["Java","Spring Boot","C#",".NET","ASP.NET MVC","ASP.NET Web API (REST)","Entity Framework"]],
+["Frontend",["JavaScript","React","HTML5","CSS3","Bootstrap"]],
+["Bases de datos",["SQL Server","MySQL","T-SQL","Procedimientos almacenados","Triggers y vistas","Modelado relacional"]],
+["Testing y QA",["Pruebas funcionales","No funcionales","Integración","Regresión","UAT","Pruebas de APIs","Cypress","Playwright","Postman","Auditores de código"]],
+["IA aplicada al desarrollo",["Hooks","MCPs","Skills","Subagentes","Agent teams","Worktrees","Plugins"]],
+["Herramientas y nube",["Git","GitHub","GitFlow","Jira","Postman","Microsoft Azure"]],
+["Metodologías",["Scrum / ágil","Análisis de requerimientos","Aseguramiento de la calidad (SQA)","Ciclo de vida del software (SDLC)"]]];
+document.getElementById('sk').innerHTML=skills.map(([t,l])=>`<div><h3>${t}</h3><ul class="tags">${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const cp=document.getElementById('cp');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('facusagasti28@gmail.com');cp.textContent='Copiado'}catch(e){cp.textContent='Copialo de arriba'}setTimeout(()=>cp.textContent='Copiar email',2000)});
+}
+</script>
+</body>
+</html>
